@@ -5,7 +5,7 @@ import SaleBanner from "@/components/SaleBanner";
 
 export default function Home() {
   return (
-    <div className="bg-black text-white overflow-hidden relative">
+    <div className="bg-black h-dvh text-white overflow-hidden relative">
       <SaleBanner />
       <div className="max-md:absolute z-50 w-full">
         <Header />
